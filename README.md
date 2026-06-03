@@ -45,16 +45,16 @@ The data was cleaned and structured to enable comparative analysis across states
 The following visualizations highlight the key analytical findings from the dataset:
 
 ### Main Dashboard
-![Main Dashboard](images/Main_Dashboard.png)
+![Main Dashboard](Images/Main_Dashboard.png)
 
 ### Demographic Analysis
-![Demographic Analysis](images/demographic_analysis.png)
+![Demographic Analysis](Images/demographic_analysis.png)
 
 ### Party Win Count
-![Party Win Count](images/party_win_count.png)
+![Party Win Count](Images/party_win_count.png)
 
 ### Swing States
-![Swing States](images/swing_states.png)
+![Swing States](Images/swing_states.png)
 
 ### Urban vs Rural
-![Urban vs Rural](images/urban_rural.png)
+![Urban vs Rural](Images/urban_rural.png)
