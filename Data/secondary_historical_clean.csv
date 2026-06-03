@@ -1,0 +1,359 @@
+ElectionYear,CandidateName,CandParty,PopularVote,PopVoteShare,ElectoralVotes,PartyGroup_x,Turnout(%),TotalVotes,Winner,PartyAffiliation,PartyGroup_y
+1788,George Washington,Independent,39624,1.0,69,Other,0.116,39624,George Washington,Independant,Other
+1788,John Adams,Federalist,0,0.0,34,Republican,0.116,39624,George Washington,Independant,Other
+1788,John Jay,Federalist,0,0.0,9,Republican,0.116,39624,George Washington,Independant,Other
+1788,Robert H. Harrison,Federalist,0,0.0,6,Republican,0.116,39624,George Washington,Independant,Other
+1788,John Rutledge,Federalist,0,0.0,6,Republican,0.116,39624,George Washington,Independant,Other
+1788,John Hancock,Federalist,0,0.0,4,Republican,0.116,39624,George Washington,Independant,Other
+1788,George Clinton,Anti-Federalist,0,0.0,3,Other,0.116,39624,George Washington,Independant,Other
+1788,Samuel Huntington,Federalist,0,0.0,2,Republican,0.116,39624,George Washington,Independant,Other
+1788,John Milton,Federalist,0,0.0,2,Republican,0.116,39624,George Washington,Independant,Other
+1788,James Armstrong,Federalist,0,0.0,1,Republican,0.116,39624,George Washington,Independant,Other
+1788,Benjamin Lincoln,Federalist,0,0.0,1,Republican,0.116,39624,George Washington,Independant,Other
+1788,Edward Telfair,Anti-Federalist,0,0.0,1,Other,0.116,39624,George Washington,Independant,Other
+1792,George Washington,Independent,28300,1.0,132,Other,0.063,28300,George Washington,Independant,Other
+1792,John Adams,Federalist,0,0.0,77,Republican,0.063,28300,George Washington,Independant,Other
+1792,George Clinton,Democratic-Republican,0,0.0,50,Democrat,0.063,28300,George Washington,Independant,Other
+1792,Thomas Jefferson,Democratic-Republican,0,0.0,4,Democrat,0.063,28300,George Washington,Independant,Other
+1792,Aaron Burr,Democratic-Republican,0,0.0,1,Democrat,0.063,28300,George Washington,Independant,Other
+1796,John Adams,Federalist,35726,0.534,71,Republican,0.201,66841,John Adams,Federalist,Republican
+1796,Thomas Jefferson,Democratic-Republican,31115,0.465,68,Democrat,0.201,66841,John Adams,Federalist,Republican
+1796,Thomas Pinckney,Federalist,0,0.0,59,Republican,0.201,66841,John Adams,Federalist,Republican
+1796,Aaron Burr,Democratic-Republican,0,0.0,30,Democrat,0.201,66841,John Adams,Federalist,Republican
+1796,Samuel Adams,Democratic-Republican,0,0.0,15,Democrat,0.201,66841,John Adams,Federalist,Republican
+1796,Oliver Ellsworth,Federalist,0,0.0,11,Republican,0.201,66841,John Adams,Federalist,Republican
+1796,George Clinton,Democratic-Republican,0,0.0,7,Democrat,0.201,66841,John Adams,Federalist,Republican
+1796,John Jay,Federalist,0,0.0,5,Republican,0.201,66841,John Adams,Federalist,Republican
+1796,James Iredell,Federalist,0,0.0,3,Republican,0.201,66841,John Adams,Federalist,Republican
+1796,George Washington,Independent,0,0.0,2,Other,0.201,66841,John Adams,Federalist,Republican
+1796,John Henry,Federalist,0,0.0,2,Republican,0.201,66841,John Adams,Federalist,Republican
+1796,Samuel Johnston,Federalist,0,0.0,2,Republican,0.201,66841,John Adams,Federalist,Republican
+1796,Charles C. Pinckney,Federalist,0,0.0,1,Republican,0.201,66841,John Adams,Federalist,Republican
+1800,Thomas Jefferson,Democratic-Republican,45467,0.605,73,Democrat,0.323,75142,Thomas Jefferson,Democratric-Republican,Democrat
+1800,Aaron Burr,Democratic-Republican,0,0.0,73,Democrat,0.323,75142,Thomas Jefferson,Democratric-Republican,Democrat
+1800,John Adams,Federalist,29621,0.394,65,Republican,0.323,75142,Thomas Jefferson,Democratric-Republican,Democrat
+1800,Charles C. Pinckney,Federalist,0,0.0,64,Republican,0.323,75142,Thomas Jefferson,Democratric-Republican,Democrat
+1800,John Jay,Federalist,0,0.0,1,Republican,0.323,75142,Thomas Jefferson,Democratric-Republican,Democrat
+1804,Thomas Jefferson,Democratic-Republican,104110,0.728,162,Democrat,0.238,143029,Thomas Jefferson,Democratric-Republican,Democrat
+1804,Charles C. Pinckney,Federalist,38919,0.272,14,Republican,0.238,143029,Thomas Jefferson,Democratric-Republican,Democrat
+1808,James Madison,Democratic-Republican,124732,0.647,122,Democrat,0.368,192691,James Madison,Democratric-Republican,Democrat
+1808,Charles C. Pinckney,Federalist,62431,0.324,47,Republican,0.368,192691,James Madison,Democratric-Republican,Democrat
+1808,George Clinton,Democratic-Republican,0,0.0,6,Democrat,0.368,192691,James Madison,Democratric-Republican,Democrat
+1808,Jamers Monroe,Democratic-Republican,4848,0.025,0,Democrat,0.368,192691,James Madison,Democratric-Republican,Democrat
+1812,James Madison,Democratic-Republican,140431,0.504,128,Democrat,0.404,278786,James Madison,Democratric-Republican,Democrat
+1812,DeWitt Clinton,Democratic-Republican,132781,0.476,89,Democrat,0.404,278786,James Madison,Democratric-Republican,Democrat
+1812,Rufus King,Federalist,5574,0.02,0,Republican,0.404,278786,James Madison,Democratric-Republican,Democrat
+1816,James Monroe,Democratic-Republican,76592,0.682,183,Democrat,0.169,112370,James Monroe,Democratric-Republican,Democrat
+1816,Rufus King,Federalist,34740,0.309,34,Republican,0.169,112370,James Monroe,Democratric-Republican,Democrat
+1820,James Monroe,Democratic-Republican,87343,0.806,231,Democrat,0.101,108359,James Monroe,Democratric-Republican,Democrat
+1820,DeWitt Clinton,Democratic-Republican,1893,0.018,0,Democrat,0.101,108359,James Monroe,Democratric-Republican,Democrat
+1820,John Q. Adams,Democratic-Republican,2215,0.02,1,Democrat,0.101,108359,James Monroe,Democratric-Republican,Democrat
+1824,Andrew Jackson,Democratic-Republican,151271,0.414,99,Democrat,0.269,365833,John Q. Adams,Democratric-Republican,Democrat
+1824,John Q. Adams,Democratic-Republican,113122,0.309,84,Democrat,0.269,365833,John Q. Adams,Democratric-Republican,Democrat
+1824,William H. Crawford,Democratic-Republican,40856,0.112,41,Democrat,0.269,365833,John Q. Adams,Democratric-Republican,Democrat
+1824,Henry Clay,Democratic-Republican,47531,0.13,37,Democrat,0.269,365833,John Q. Adams,Democratric-Republican,Democrat
+1828,Andrew Jackson,Democratic,638348,0.553,171,Democrat,0.573,1153779,Andrew Jackson,Democratic,Democrat
+1828,John Q. Adams,National Republican,507440,0.44,83,Republican,0.573,1153779,Andrew Jackson,Democratic,Democrat
+1832,Andrew Jackson,Democratic,701780,0.542,219,Democrat,0.57,1293973,Andrew Jackson,Democratic,Democrat
+1832,Henry Clay Sr.,National Republican,484205,0.374,49,Republican,0.57,1293973,Andrew Jackson,Democratic,Democrat
+1832,John Floyd,Nullifier,0,0.0,11,Other,0.57,1293973,Andrew Jackson,Democratic,Democrat
+1832,William Wirt,Anti-Masonic,100715,0.078,7,Other,0.57,1293973,Andrew Jackson,Democratic,Democrat
+1836,Martin Van Buren,Democratic,764176,0.508,170,Democrat,0.565,1503534,Martin Van Buren,Democratic,Democrat
+1836,William H. Harrison,Whig,550816,0.366,73,Republican,0.565,1503534,Martin Van Buren,Democratic,Democrat
+1836,Hugh Lawson White,Whig,146107,0.097,26,Republican,0.565,1503534,Martin Van Buren,Democratic,Democrat
+1836,Daniel Webster,Whig,41201,0.027,14,Republican,0.565,1503534,Martin Van Buren,Democratic,Democrat
+1836,Willie Person Mangum,Whig,0,0.0,11,Republican,0.565,1503534,Martin Van Buren,Democratic,Democrat
+1840,William H. Harrison,Whig,1275390,0.529,234,Republican,0.803,2411808,William H. Harrison,Whig,Republican
+1840,Martin Van Buren,Democratic,1128854,0.468,60,Democrat,0.803,2411808,William H. Harrison,Whig,Republican
+1840,James G. Birney,Liberty (1800s),6797,0.003,0,Other,0.803,2411808,William H. Harrison,Whig,Republican
+1844,James K. Polk,Democratic,1339494,0.495,170,Democrat,0.792,2703659,James K. Polk,Democratic,Democrat
+1844,Henry Clay Sr.,Whig,1300004,0.481,105,Republican,0.792,2703659,James K. Polk,Democratic,Democrat
+1844,James G. Birney,Liberty (1800s),62103,0.023,0,Other,0.792,2703659,James K. Polk,Democratic,Democrat
+1848,Zachary Taylor,Whig,1361393,0.473,163,Republican,0.728,2879184,Zachary Taylor,Whig,Republican
+1848,Lewis Cass,Democratic,1223460,0.425,127,Democrat,0.728,2879184,Zachary Taylor,Whig,Republican
+1848,Martin Van Burin,Free Soil,291501,0.101,0,Other,0.728,2879184,Zachary Taylor,Whig,Republican
+1848,Gerrit Smith,Liberty (1800s),2545,0.001,0,Other,0.728,2879184,Zachary Taylor,Whig,Republican
+1852,Franklin Pierce,Democratic,1607510,0.508,254,Democrat,0.695,3161830,Franklin Pierce,Democratic,Democrat
+1852,Winfield Scott,Whig,1385942,0.438,42,Republican,0.695,3161830,Franklin Pierce,Democratic,Democrat
+1852,John Parker Hale,Free Soil,155210,0.049,0,Other,0.695,3161830,Franklin Pierce,Democratic,Democrat
+1852,Daniel Webster,Union,6994,0.002,0,Other,0.695,3161830,Franklin Pierce,Democratic,Democrat
+1852,Jacob Broom,Know Nothing,2566,0.001,0,Other,0.695,3161830,Franklin Pierce,Democratic,Democrat
+1852,George M. Troup,Southern Rights,2331,0.001,0,Other,0.695,3161830,Franklin Pierce,Democratic,Democrat
+1856,James Buchanan Jr.,Democratic,1836072,0.453,174,Democrat,0.794,4056647,James Buchanan,Democratic,Democrat
+1856,John C. Fremont,Republican,1342345,0.331,114,Republican,0.794,4056647,James Buchanan,Democratic,Democrat
+1856,Millard Fillmore,Know Nothing,873053,0.215,8,Other,0.794,4056647,James Buchanan,Democratic,Democrat
+1860,Abraham Lincoln,Republican,1865908,0.398,180,Republican,0.818,4685561,Abraham Lincoln,Republican,Republican
+1860,John C. Breckenridge,Democratic,848019,0.181,72,Democrat,0.818,4685561,Abraham Lincoln,Republican,Republican
+1860,John bell,Constitutional Union,590901,0.126,39,Other,0.818,4685561,Abraham Lincoln,Republican,Republican
+1860,Stephen A. Douglas,Democratic,1380202,0.295,12,Democrat,0.818,4685561,Abraham Lincoln,Republican,Republican
+1864,Abraham Lincoln,Republican,2218388,0.55,212,Republican,0.763,4031887,Abraham Lincoln,Republican,Republican
+1864,George B. McClellan,Democratic,1812807,0.45,21,Democrat,0.763,4031887,Abraham Lincoln,Republican,Republican
+1868,Ulysses S. Grant,Republican,3013650,0.527,214,Republican,0.809,5722440,Ulysses S. Grant,Republican,Republican
+1868,Horatio Seymour,Democratic,2708744,0.473,80,Democrat,0.809,5722440,Ulysses S. Grant,Republican,Republican
+1872,Ulysses S. Grant,Republican,3598235,0.556,286,Republican,0.721,6467678,Ulysses S. Grant,Republican,Republican
+1872,Thomas A. Hendricks,Democratic,0,0.0,42,Democrat,0.721,6467678,Ulysses S. Grant,Republican,Republican
+1872,Benjamin G. Brown,Liberal Republican,0,0.0,18,Republican,0.721,6467678,Ulysses S. Grant,Republican,Republican
+1872,Horace Greeley,Liberal Republican,2864761,0.443,3,Republican,0.721,6467678,Ulysses S. Grant,Republican,Republican
+1872,Charles J. Jenkins,Democratic,0,0.0,2,Democrat,0.721,6467678,Ulysses S. Grant,Republican,Republican
+1872,David Davis,Liberal Republican,0,0.0,1,Republican,0.721,6467678,Ulysses S. Grant,Republican,Republican
+1872,Charles O'Conor,Straight-Out Democrats,18602,0.003,0,Democrat,0.721,6467678,Ulysses S. Grant,Republican,Republican
+1872,James Black,Prohibition,5607,0.001,0,Other,0.721,6467678,Ulysses S. Grant,Republican,Republican
+1876,Rutherford B. Hayes,Republican,4034142,0.479,185,Republican,0.826,8418659,Rutherford B. Hayes,Republican,Republican
+1876,Samuel J. Tilden,Democratic,4286808,0.509,184,Democrat,0.826,8418659,Rutherford B. Hayes,Republican,Republican
+1876,Peter Cooper,Greenback,83726,0.01,0,Other,0.826,8418659,Rutherford B. Hayes,Republican,Republican
+1876,Green C. Smith,Prohibition,6945,0.001,0,Other,0.826,8418659,Rutherford B. Hayes,Republican,Republican
+1876,James Walker,American National,463,0.0,0,Other,0.826,8418659,Rutherford B. Hayes,Republican,Republican
+1880,James A. Garfield,Republican,4454443,0.483,214,Republican,0.805,9219477,James A. Garfield,Republican,Republican
+1880,Winfield S. Hancock,Democratic,4444976,0.482,155,Democrat,0.805,9219477,James A. Garfield,Republican,Republican
+1880,James B. Weaver,Greenback,308649,0.034,0,Other,0.805,9219477,James A. Garfield,Republican,Republican
+1880,Neal Dow,Prohibition,10364,0.001,0,Other,0.805,9219477,James A. Garfield,Republican,Republican
+1880,John W. Phelps,Anti-Masonic,1045,0.0,0,Other,0.805,9219477,James A. Garfield,Republican,Republican
+1884,Grover Cleveland,Democratic,4914482,0.488,219,Democrat,0.782,10060145,Grover Cleveland,Democratic,Democrat
+1884,James G. Blaine,Republican,4856903,0.483,182,Republican,0.782,10060145,Grover Cleveland,Democratic,Democrat
+1884,John P. St. John,Prohibition,147482,0.015,0,Other,0.782,10060145,Grover Cleveland,Democratic,Democrat
+1884,Benjamin F. Butler,Greenback,134294,0.013,0,Other,0.782,10060145,Grover Cleveland,Democratic,Democrat
+1884,Belva A. B. Lockwood,Equal Rights,4194,0.0,0,Other,0.782,10060145,Grover Cleveland,Democratic,Democrat
+1888,Benjamin Harrison,Republican,5443892,0.478,233,Republican,0.805,11383320,Benjamin Harrison,Republican,Republican
+1888,Grover Cleveland,Democratic,5534488,0.486,168,Democrat,0.805,11383320,Benjamin Harrison,Republican,Republican
+1888,Clinton B. Fisk,Prohibition,249819,0.022,0,Other,0.805,11383320,Benjamin Harrison,Republican,Republican
+1888,Alson Jenness Streeter,Union Labor,146602,0.013,0,Other,0.805,11383320,Benjamin Harrison,Republican,Republican
+1892,Grover Cleveland,Democratic,5553898,0.46,277,Democrat,0.758,12068037,Grover Cleveland,Democratic,Democrat
+1892,Benjamin Harrison,Republican,5190819,0.43,145,Republican,0.758,12068037,Grover Cleveland,Democratic,Democrat
+1892,James B. Weaver,Populist,1026595,0.085,22,Other,0.758,12068037,Grover Cleveland,Democratic,Democrat
+1892,John Bidwell,Prohibition,270879,0.022,0,Other,0.758,12068037,Grover Cleveland,Democratic,Democrat
+1892,Simon Wing,Socialist Labor,21173,0.002,0,Other,0.758,12068037,Grover Cleveland,Democratic,Democrat
+1896,William McKinley Jr.,Republican,7111607,0.51,271,Republican,0.796,13936957,William McKinley,Republican,Republican
+1896,William J. Bryan,Democratic,6509052,0.467,176,Democrat,0.796,13936957,William McKinley,Republican,Republican
+1896,John M. Palmer,National Democratic,134645,0.01,0,Democrat,0.796,13936957,William McKinley,Republican,Republican
+1896,Joshua Levering,Prohibition,131312,0.009,0,Other,0.796,13936957,William McKinley,Republican,Republican
+1896,Charles H. Matchett,Socialist Labor,36373,0.003,0,Other,0.796,13936957,William McKinley,Republican,Republican
+1896,Charles E. Bentley,Prohibition,13968,0.001,0,Other,0.796,13936957,William McKinley,Republican,Republican
+1900,William McKinley Jr.,Republican,7228864,0.516,292,Republican,0.737,13997426,William McKinley,Republican,Republican
+1900,William J. Bryan,Democratic,6370932,0.455,155,Democrat,0.737,13997426,William McKinley,Republican,Republican
+1900,John G. Woolley,Prohibition,210864,0.015,0,Other,0.737,13997426,William McKinley,Republican,Republican
+1900,Eugene V. Debs,Social Democratic,87945,0.006,0,Democrat,0.737,13997426,William McKinley,Republican,Republican
+1900,Wharton Barker,Populist,50989,0.004,0,Other,0.737,13997426,William McKinley,Republican,Republican
+1900,Joseph F. Malloney,Socialist Labor,40943,0.003,0,Other,0.737,13997426,William McKinley,Republican,Republican
+1904,Theodore Roosevelt Jr.,Republican,7630457,0.564,336,Republican,0.655,13525002,Theodore Roosevelt,Republican,Republican
+1904,Alton B. Parker,Democratic,5083880,0.376,140,Democrat,0.655,13525002,Theodore Roosevelt,Republican,Republican
+1904,Eugene V. Debs,Socialist,402810,0.03,0,Other,0.655,13525002,Theodore Roosevelt,Republican,Republican
+1904,Silas C. Swallow,Prohibition,259102,0.019,0,Other,0.655,13525002,Theodore Roosevelt,Republican,Republican
+1904,Thomas E. Watson,Populist,114070,0.008,0,Other,0.655,13525002,Theodore Roosevelt,Republican,Republican
+1904,Charles H. Corregan,Socialist Labor,33454,0.002,0,Other,0.655,13525002,Theodore Roosevelt,Republican,Republican
+1908,William H. Taft,Republican,7678335,0.516,321,Republican,0.657,14889239,William H. Taft,Republican,Republican
+1908,William J. Bryan,Democratic,6408979,0.43,162,Democrat,0.657,14889239,William H. Taft,Republican,Republican
+1908,Eugene V. Debs,Socialist,420852,0.028,0,Other,0.657,14889239,William H. Taft,Republican,Republican
+1908,Eugene W. Chafin,Prohibition,254087,0.017,0,Other,0.657,14889239,William H. Taft,Republican,Republican
+1908,Thomas Louis Hisgen,Independence,82574,0.006,0,Other,0.657,14889239,William H. Taft,Republican,Republican
+1908,Thomas E. Watson,Populist,28862,0.002,0,Other,0.657,14889239,William H. Taft,Republican,Republican
+1908,August Gillhaus,Socialist Labor,14031,0.001,0,Other,0.657,14889239,William H. Taft,Republican,Republican
+1912,Woodrow Wilson,Democratic,6296284,0.418,435,Democrat,0.59,15048834,Woodrow Wilson,Democratic,Democrat
+1912,Theodore Roosevelt Jr.,Progressive,4122721,0.274,88,Other,0.59,15048834,Woodrow Wilson,Democratic,Democrat
+1912,William H. Taft,Republican,3486242,0.232,8,Republican,0.59,15048834,Woodrow Wilson,Democratic,Democrat
+1912,Eugene V. Debs,Socialist,901551,0.06,0,Other,0.59,15048834,Woodrow Wilson,Democratic,Democrat
+1912,Eugene W. Chafin,Prohibition,208156,0.014,0,Other,0.59,15048834,Woodrow Wilson,Democratic,Democrat
+1912,Arthur Elmer Reimer,Socialist Labor,29324,0.002,0,Other,0.59,15048834,Woodrow Wilson,Democratic,Democrat
+1916,Woodrow Wilson,Democratic,9126868,0.492,277,Democrat,0.618,18536585,Woodrow Wilson,Democratic,Democrat
+1916,Charles E. Hughes Sr.,Republican,8548728,0.461,254,Republican,0.618,18536585,Woodrow Wilson,Democratic,Democrat
+1916,Allan L. Benson,Socialist,590524,0.032,0,Other,0.618,18536585,Woodrow Wilson,Democratic,Democrat
+1916,James F. Hanly,Prohibition,221302,0.012,0,Other,0.618,18536585,Woodrow Wilson,Democratic,Democrat
+1916,Arthur Elmer Reimer,Socialist Labor,15295,0.001,0,Other,0.618,18536585,Woodrow Wilson,Democratic,Democrat
+1920,Warren G. Harding,Republican,16144093,0.603,404,Republican,0.492,26765180,William G. Harding,Republican,Republican
+1920,James M. Cox,Democratic,9139661,0.341,127,Democrat,0.492,26765180,William G. Harding,Republican,Republican
+1920,Eugene V. Debs,Socialist,913693,0.034,0,Other,0.492,26765180,William G. Harding,Republican,Republican
+1920,Parley P. Christensen,Farmer-Labor,265398,0.01,0,Other,0.492,26765180,William G. Harding,Republican,Republican
+1920,Aaron S. Watkins,Prohibition,188787,0.007,0,Other,0.492,26765180,William G. Harding,Republican,Republican
+1920,James E. Ferguson Jr.,American (1920),47968,0.002,0,Other,0.492,26765180,William G. Harding,Republican,Republican
+1920,William W. Cox,Socialist Labor,31084,0.001,0,Other,0.492,26765180,William G. Harding,Republican,Republican
+1920,Robert C. Macauley,Single Tax,5750,0.0,0,Other,0.492,26765180,William G. Harding,Republican,Republican
+1924,Calvin Collidge Jr.,Republican,15723789,0.54,382,Republican,0.489,29097107,Calvin Coolidge,Republican,Republican
+1924,John W. Davis,Democratic,8386242,0.288,136,Democrat,0.489,29097107,Calvin Coolidge,Republican,Republican
+1924,Robert M. La Follette Sr.,Progressive,4831706,0.166,13,Other,0.489,29097107,Calvin Coolidge,Republican,Republican
+1924,Herman P. Faris,Prohibition,55951,0.002,0,Other,0.489,29097107,Calvin Coolidge,Republican,Republican
+1924,William E. Foster,Communist,38669,0.001,0,Other,0.489,29097107,Calvin Coolidge,Republican,Republican
+1924,Frank T. Johns,Socialist Labor,28633,0.001,0,Other,0.489,29097107,Calvin Coolidge,Republican,Republican
+1924,Gilbert O. Nations,American (1924),24325,0.001,0,Other,0.489,29097107,Calvin Coolidge,Republican,Republican
+1928,Herbert C. Hoover,Republican,21427123,0.582,444,Republican,0.569,36807012,Herbert Hoover,Republican,Republican
+1928,Alfred E. Smith,Democratic,15015464,0.408,87,Democrat,0.569,36807012,Herbert Hoover,Republican,Republican
+1928,Norman M. Thomas,Socialist,267478,0.007,0,Other,0.569,36807012,Herbert Hoover,Republican,Republican
+1928,William E. Foster,Communist,48551,0.001,0,Other,0.569,36807012,Herbert Hoover,Republican,Republican
+1928,Verne L. Reynolds,Socialist Labor,21590,0.001,0,Other,0.569,36807012,Herbert Hoover,Republican,Republican
+1928,William F. Varney,Prohibition,20095,0.0,0,Other,0.569,36807012,Herbert Hoover,Republican,Republican
+1928,Frank Webb,Farmer-Labor,6390,0.0,0,Other,0.569,36807012,Herbert Hoover,Republican,Republican
+1932,Franklin D. Roosevelt,Democratic,22821277,0.574,472,Democrat,0.569,39751898,Franklin D. Roosevelt,Democratic,Democrat
+1932,Herbert C. Hoover,Republican,15761254,0.396,59,Republican,0.569,39751898,Franklin D. Roosevelt,Democratic,Democrat
+1932,Norman M. Thomas,Socialist,884885,0.022,0,Other,0.569,39751898,Franklin D. Roosevelt,Democratic,Democrat
+1932,William E. Foster,Communist,103307,0.003,0,Other,0.569,39751898,Franklin D. Roosevelt,Democratic,Democrat
+1932,William D. Upshaw,Prohibition,81905,0.002,0,Other,0.569,39751898,Franklin D. Roosevelt,Democratic,Democrat
+1932,William H. Harvey,Liberty (1900s),53425,0.001,0,Other,0.569,39751898,Franklin D. Roosevelt,Democratic,Democrat
+1932,Verne L. Reynolds,Socialist Labor,34038,0.001,0,Other,0.569,39751898,Franklin D. Roosevelt,Democratic,Democrat
+1932,Jacob S. Coxey Sr.,Farmer-Labor,7431,0.0,0,Other,0.569,39751898,Franklin D. Roosevelt,Democratic,Democrat
+1936,Franklin D. Roosevelt,Democratic,27752648,0.608,523,Democrat,0.61,45647699,Franklin D. Roosevelt,Democratic,Democrat
+1936,Alfred M. Landon,Republican,16681862,0.365,8,Republican,0.61,45647699,Franklin D. Roosevelt,Democratic,Democrat
+1936,William F. Lemke,Union (1936),892378,0.02,0,Other,0.61,45647699,Franklin D. Roosevelt,Democratic,Democrat
+1936,Norman M. Thomas,Socialist,187910,0.004,0,Other,0.61,45647699,Franklin D. Roosevelt,Democratic,Democrat
+1936,Earl R. Browder,Communist,79315,0.002,0,Other,0.61,45647699,Franklin D. Roosevelt,Democratic,Democrat
+1936,David L. Colvin,Prohibition,37646,0.001,0,Other,0.61,45647699,Franklin D. Roosevelt,Democratic,Democrat
+1936,John W. Aiken,Socialist Labor,12799,0.0,0,Other,0.61,45647699,Franklin D. Roosevelt,Democratic,Democrat
+1940,Franklin D. Roosevelt,Democratic,27313945,0.547,449,Democrat,0.624,49902113,Franklin D. Roosevelt,Democratic,Democrat
+1940,Wendell L. Willkie,Republican,22347744,0.448,82,Republican,0.624,49902113,Franklin D. Roosevelt,Democratic,Democrat
+1940,Norman M. Thomas,Socialist,116599,0.002,0,Other,0.624,49902113,Franklin D. Roosevelt,Democratic,Democrat
+1940,Roger W. Babson,Prohibition,57903,0.001,0,Other,0.624,49902113,Franklin D. Roosevelt,Democratic,Democrat
+1940,Earl R. Browder,Communist,48557,0.001,0,Other,0.624,49902113,Franklin D. Roosevelt,Democratic,Democrat
+1940,John W. Aiken,Socialist Labor,14883,0.0,0,Other,0.624,49902113,Franklin D. Roosevelt,Democratic,Democrat
+1944,Franklin D. Roosevelt,Democratic,25612916,0.534,432,Democrat,0.559,47977063,Franklin D. Roosevelt,Democratic,Democrat
+1944,Thomas E. Dewey,Republican,22017929,0.459,99,Republican,0.559,47977063,Franklin D. Roosevelt,Democratic,Democrat
+1944,Norman M. Thomas,Socialist,143238,0.003,0,Other,0.559,47977063,Franklin D. Roosevelt,Democratic,Democrat
+1944,Claude A. Watson,Prohibition,79017,0.002,0,Other,0.559,47977063,Franklin D. Roosevelt,Democratic,Democrat
+1944,Edward A. Teichert,Socialist Labor,45188,0.001,0,Other,0.559,47977063,Franklin D. Roosevelt,Democratic,Democrat
+1948,Harry S. Truman,Democratic,24179347,0.496,303,Democrat,0.522,48793535,Harry S. Truman,Democratic,Democrat
+1948,Thomas E. Dewey,Republican,21991292,0.451,189,Republican,0.522,48793535,Harry S. Truman,Democratic,Democrat
+1948,James S. Thurmond Sr.,States' Rights Democratic,1175930,0.024,39,Democrat,0.522,48793535,Harry S. Truman,Democratic,Democrat
+1948,Henry A. Wallace,Progressive,1157328,0.024,0,Other,0.522,48793535,Harry S. Truman,Democratic,Democrat
+1948,Norman M. Thomas,Socialist,139569,0.003,0,Other,0.522,48793535,Harry S. Truman,Democratic,Democrat
+1948,Claude A. Watson,Prohibition,103708,0.002,0,Other,0.522,48793535,Harry S. Truman,Democratic,Democrat
+1948,Edward A. Teichert,Socialist Labor,29244,0.001,0,Other,0.522,48793535,Harry S. Truman,Democratic,Democrat
+1948,Farrell Dobbs,Socialist Workers,13613,0.0,0,Other,0.522,48793535,Harry S. Truman,Democratic,Democrat
+1952,Dwight D. Eisenhower,Republican,34075529,0.552,442,Republican,0.623,61751942,Dwight D. Eisenhower,Republican,Republican
+1952,Adlai E. Stevenson II,Democratic,27375095,0.443,89,Democrat,0.623,61751942,Dwight D. Eisenhower,Republican,Republican
+1952,Vincent Hallinan,Progressive,140746,0.002,0,Other,0.623,61751942,Dwight D. Eisenhower,Republican,Republican
+1952,Stuart Hamblen,Prohibition,73412,0.001,0,Other,0.623,61751942,Dwight D. Eisenhower,Republican,Republican
+1952,Eric Hass,Socialist Labor,30406,0.0,0,Other,0.623,61751942,Dwight D. Eisenhower,Republican,Republican
+1952,Darlington Hoopes,Socialist,20203,0.0,0,Other,0.623,61751942,Dwight D. Eisenhower,Republican,Republican
+1952,Douglas MacArthur,Constitution,17205,0.0,0,Other,0.623,61751942,Dwight D. Eisenhower,Republican,Republican
+1952,Farrell Dobbs,Socialist Workers,10312,0.0,0,Other,0.623,61751942,Dwight D. Eisenhower,Republican,Republican
+1956,Dwight D. Eisenhower,Republican,35579180,0.574,457,Republican,0.602,62021328,Dwight D. Eisenhower,Republican,Republican
+1956,Adlai E. Stevenson II,Democratic,26028028,0.42,73,Democrat,0.602,62021328,Dwight D. Eisenhower,Republican,Republican
+1956,Thomas C. Andrews,States' Rights Democratic,196108956,3.162,0,Democrat,0.602,62021328,Dwight D. Eisenhower,Republican,Republican
+1956,Eric Hass,Socialist Labor,44300,0.001,0,Other,0.602,62021328,Dwight D. Eisenhower,Republican,Republican
+1956,Enoch A. Holtwick,Prohibition,41937,0.001,0,Other,0.602,62021328,Dwight D. Eisenhower,Republican,Republican
+1956,Farrell Dobbs,Socialist Workers,7797,0.0,0,Other,0.602,62021328,Dwight D. Eisenhower,Republican,Republican
+1956,Harry F. Byrd Sr.,States' Rights Democratic,2657,0.0,0,Democrat,0.602,62021328,Dwight D. Eisenhower,Republican,Republican
+1956,Darlington Hoopes,Socialist,2128,0.0,0,Other,0.602,62021328,Dwight D. Eisenhower,Republican,Republican
+1956,Henry B. Krajewski,American Third,1829,0.0,0,Other,0.602,62021328,Dwight D. Eisenhower,Republican,Republican
+1956,Gerald L. K. Smith,Christian Nationalist,8,0.0,0,Other,0.602,62021328,Dwight D. Eisenhower,Republican,Republican
+1956,Walter B. Jones,Democratic,0,0.0,1,Democrat,0.602,62021328,Dwight D. Eisenhower,Republican,Republican
+1960,John F. Kennedy,Democratic,34220984,0.497,303,Democrat,0.638,68832482,John F. Kennedy,Democratic,Democrat
+1960,Richard M. Nixon,Republican,34108157,0.496,219,Republican,0.638,68832482,John F. Kennedy,Democratic,Democrat
+1960,Harry F. Byrd Sr.,Democratic,610409,0.009,15,Democrat,0.638,68832482,John F. Kennedy,Democratic,Democrat
+1960,Eric Hass,Socialist Labor,47522,0.001,0,Other,0.638,68832482,John F. Kennedy,Democratic,Democrat
+1960,Rutherford L. Decker,Prohibition,46203,0.001,0,Other,0.638,68832482,John F. Kennedy,Democratic,Democrat
+1960,Orval E. Faubus,States' Rights Democratic,44984,0.001,0,Democrat,0.638,68832482,John F. Kennedy,Democratic,Democrat
+1960,Farrell Dobbs,Socialist Workers,40175,0.001,0,Other,0.638,68832482,John F. Kennedy,Democratic,Democrat
+1960,Charles L. Sullivan,Constitution,18162,0.0,0,Other,0.638,68832482,John F. Kennedy,Democratic,Democrat
+1960,Joseph Bracken Lee,Conservative,8708,0.0,0,Other,0.638,68832482,John F. Kennedy,Democratic,Democrat
+1964,Lyndon B. Johnson,Democratic,43127041,0.61,486,Democrat,0.628,70639284,Lyndon B. Johnson,Democratic,Democrat
+1964,Barry M. Goldwater,Republican,27175754,0.385,52,Republican,0.628,70639284,Lyndon B. Johnson,Democratic,Democrat
+1964,Eric Hass,Socialist Labor,45189,0.001,0,Other,0.628,70639284,Lyndon B. Johnson,Democratic,Democrat
+1964,Clifton DeBerry,Socialist Workers,32706,0.0,0,Other,0.628,70639284,Lyndon B. Johnson,Democratic,Democrat
+1964,Earle H. Munn,Prohibition,23267,0.0,0,Other,0.628,70639284,Lyndon B. Johnson,Democratic,Democrat
+1964,John Kasper,States' Rights Democratic,6953,0.0,0,Democrat,0.628,70639284,Lyndon B. Johnson,Democratic,Democrat
+1964,Joseph B. Lightburn,Constitution,5061,0.0,0,Other,0.628,70639284,Lyndon B. Johnson,Democratic,Democrat
+1968,Richard M. Nixon,Republican,31783783,0.434,301,Republican,0.625,73199998,Richard Nixon,Republican,Republican
+1968,Hubert H. Humphrey,Democratic,31271839,0.427,191,Democrat,0.625,73199998,Richard Nixon,Republican,Republican
+1968,George C. Wallace,American Independent,9901118,0.135,46,Other,0.625,73199998,Richard Nixon,Republican,Republican
+1972,Richard M. Nixon,Republican,47168710,0.607,520,Republican,0.562,77744030,Richard Nixon,Republican,Republican
+1972,George S. McGovern,Democratic,29173222,0.375,17,Democrat,0.562,77744030,Richard Nixon,Republican,Republican
+1972,John G. Schmitz,American Independent,1100868,0.014,0,Other,0.562,77744030,Richard Nixon,Republican,Republican
+1972,Linda Jenness,Socialist Workers,83380,0.001,0,Other,0.562,77744030,Richard Nixon,Republican,Republican
+1972,Benjamin Spock,People's,78759,0.001,0,Other,0.562,77744030,Richard Nixon,Republican,Republican
+1972,Louis Fisher,Socialist Labor,53814,0.001,0,Other,0.562,77744030,Richard Nixon,Republican,Republican
+1972,Gus Hall,Communist,25598,0.0,0,Other,0.562,77744030,Richard Nixon,Republican,Republican
+1972,Evelyn Reed,Socialist Workers,13878,0.0,0,Other,0.562,77744030,Richard Nixon,Republican,Republican
+1972,Harold Munn,Prohibition,13497,0.0,0,Other,0.562,77744030,Richard Nixon,Republican,Republican
+1972,John G. Hospers,Libertarian,3674,0.0,1,Other,0.562,77744030,Richard Nixon,Republican,Republican
+1972,John Mahalchik,America First,1743,0.0,0,Other,0.562,77744030,Richard Nixon,Republican,Republican
+1976,James E. Carter Jr.,Democratic,40831881,0.501,297,Democrat,0.548,81531584,Jimmy Carter,Democratic,Democrat
+1976,Gerold R. Ford Jr.,Republican,39148634,0.48,240,Republican,0.548,81531584,Jimmy Carter,Democratic,Democrat
+1976,Ronald W. Reagan,Republican,0,0.0,1,Republican,0.548,81531584,Jimmy Carter,Democratic,Democrat
+1976,Eugene McCarthy,Independent,740460,0.009,0,Other,0.548,81531584,Jimmy Carter,Democratic,Democrat
+1976,Roger MacBride,Libertarian,172557,0.002,0,Other,0.548,81531584,Jimmy Carter,Democratic,Democrat
+1976,Lester Maddox,American Independent,170274,0.002,0,Other,0.548,81531584,Jimmy Carter,Democratic,Democrat
+1976,Thomas J. Anderson,American,158271,0.002,0,Other,0.548,81531584,Jimmy Carter,Democratic,Democrat
+1976,Peter Camejo,Socialist Workers,90986,0.001,0,Other,0.548,81531584,Jimmy Carter,Democratic,Democrat
+1976,Gus Hall,Communist,58709,0.001,0,Other,0.548,81531584,Jimmy Carter,Democratic,Democrat
+1976,Margaret Wright,People's,49013,0.001,0,Other,0.548,81531584,Jimmy Carter,Democratic,Democrat
+1976,Lyndon LaRouche,US Labor,40043,0.0,0,Other,0.548,81531584,Jimmy Carter,Democratic,Democrat
+1980,Ronald W. Reagan,Republican,43903230,0.507,489,Republican,0.542,86509678,Ronald Reagan,Republican,Republican
+1980,James E. Carter Jr.,Democratic,35480115,0.41,49,Democrat,0.542,86509678,Ronald Reagan,Republican,Republican
+1980,John B. Anderson,Independent,5719850,0.066,0,Other,0.542,86509678,Ronald Reagan,Republican,Republican
+1980,Edward E. Clark,Libertarian,921128,0.011,0,Other,0.542,86509678,Ronald Reagan,Republican,Republican
+1980,Barry Commoner,Citizens,233052,0.003,0,Other,0.542,86509678,Ronald Reagan,Republican,Republican
+1980,Gus Hall,Communist,44933,0.0,0,Other,0.542,86509678,Ronald Reagan,Republican,Republican
+1980,John R. Rarick,American Independent,40906,0.0,0,Other,0.542,86509678,Ronald Reagan,Republican,Republican
+1980,Clifton DeBerry,Socialist Workers,38738,0.0,0,Other,0.542,86509678,Ronald Reagan,Republican,Republican
+1980,Ellen C. McCormack,Right to Life,32320,0.0,0,Other,0.542,86509678,Ronald Reagan,Republican,Republican
+1980,Maureen Smith,Peace and Freedom,18116,0.0,0,Other,0.542,86509678,Ronald Reagan,Republican,Republican
+1984,Ronald W. Reagan,Republican,54455472,0.588,525,Republican,0.552,92653233,Ronald Reagan,Republican,Republican
+1984,Walter F. Mondale,Democratic,37577352,0.406,13,Democrat,0.552,92653233,Ronald Reagan,Republican,Republican
+1984,David Bergland,Libertarian,228111,0.002,0,Other,0.552,92653233,Ronald Reagan,Republican,Republican
+1984,Lyndon LaRouche,Independent,78809,0.001,0,Other,0.552,92653233,Ronald Reagan,Republican,Republican
+1984,Sonia Johnson,Citizens,72161,0.001,0,Other,0.552,92653233,Ronald Reagan,Republican,Republican
+1984,Bob Richards,Populist,66324,0.001,0,Other,0.552,92653233,Ronald Reagan,Republican,Republican
+1984,Dennis L. Serrette,New Alliance,46853,0.0,0,Other,0.552,92653233,Ronald Reagan,Republican,Republican
+1984,Gus Hall,Communist,36386,0.0,0,Other,0.552,92653233,Ronald Reagan,Republican,Republican
+1984,Melvin T. Mason,Socialist Workers,24699,0.0,0,Other,0.552,92653233,Ronald Reagan,Republican,Republican
+1984,Larry Holmes,Workers World,17985,0.0,0,Other,0.552,92653233,Ronald Reagan,Republican,Republican
+1988,George H. W. Bush,Republican,48886597,0.534,426,Republican,0.528,91594686,George H. W. Bush,Republican,Republican
+1988,Michael S. Dukakis,Democratic,41809476,0.456,111,Democrat,0.528,91594686,George H. W. Bush,Republican,Republican
+1988,Lloyd M. Bentsen Jr.,Democratic,0,0.0,1,Democrat,0.528,91594686,George H. W. Bush,Republican,Republican
+1988,Ronald E. Paul,Libertarian,431750,0.005,0,Other,0.528,91594686,George H. W. Bush,Republican,Republican
+1988,Lenora B. Fulani,New Alliance,217221,0.002,0,Other,0.528,91594686,George H. W. Bush,Republican,Republican
+1992,Bill Clinton,Democratic,44909889,0.43,370,Democrat,0.581,104423923,Bill Clinton,Democratic,Democrat
+1992,George H. W. Bush,Republican,39104550,0.375,168,Republican,0.581,104423923,Bill Clinton,Democratic,Democrat
+1992,Ross Perot,Independent,19743821,0.189,0,Other,0.581,104423923,Bill Clinton,Democratic,Democrat
+1992,Andre V. Marrou,Libertarian,290087,0.003,0,Other,0.581,104423923,Bill Clinton,Democratic,Democrat
+1992,Bo Gritz,Populist,106152,0.001,0,Other,0.581,104423923,Bill Clinton,Democratic,Democrat
+1992,Lenora Fulani,New Alliance,73622,0.001,0,Other,0.581,104423923,Bill Clinton,Democratic,Democrat
+1992,Howard J. Phillips,US Taxpayers,43369,0.0,0,Other,0.581,104423923,Bill Clinton,Democratic,Democrat
+1996,Bill Clinton,Democratic,47401185,0.492,379,Democrat,0.517,96277634,Bill Clinton,Democratic,Democrat
+1996,Robert J. Dole,Republican,39197469,0.407,159,Republican,0.517,96277634,Bill Clinton,Democratic,Democrat
+1996,Ross Perot,Reform,8085294,0.084,0,Other,0.517,96277634,Bill Clinton,Democratic,Democrat
+1996,Ralph Nader,Green,685297,0.007,0,Other,0.517,96277634,Bill Clinton,Democratic,Democrat
+1996,Harry E. Browne,Libertarian,485759,0.005,0,Other,0.517,96277634,Bill Clinton,Democratic,Democrat
+1996,Howard J. Phillips,US Taxpayers,184656,0.002,0,Other,0.517,96277634,Bill Clinton,Democratic,Democrat
+1996,John S. Hagelin,Natural Law,113670,0.001,0,Other,0.517,96277634,Bill Clinton,Democratic,Democrat
+2000,George W. Bush,Republican,50456002,0.479,271,Republican,0.542,105421423,George Bush,Republican,Republican
+2000,Al Gore Jr.,Democratic,50999897,0.484,266,Democrat,0.542,105421423,George Bush,Republican,Republican
+2000,Ralph Nader,Green,2882955,0.027,0,Other,0.542,105421423,George Bush,Republican,Republican
+2000,Pat Buchanan,Reform,448895,0.004,0,Other,0.542,105421423,George Bush,Republican,Republican
+2000,Harry Browne,Libertarian,384431,0.004,0,Other,0.542,105421423,George Bush,Republican,Republican
+2000,Howard J. Phillips,Constitution (1999),98020,0.001,0,Other,0.542,105421423,George Bush,Republican,Republican
+2000,John Hagelin,Natural Law,83714,0.001,0,Other,0.542,105421423,George Bush,Republican,Republican
+2004,George W. Bush,Republican,62040610,0.507,286,Republican,0.601,122295345,George Bush,Republican,Republican
+2004,John F. Kerry,Democratic,59028444,0.483,251,Democrat,0.601,122295345,George Bush,Republican,Republican
+2004,John Edwards,Democratic,5,0.0,1,Democrat,0.601,122295345,George Bush,Republican,Republican
+2004,Ralph Nader,Independent,465650,0.004,0,Other,0.601,122295345,George Bush,Republican,Republican
+2004,Michael Badnarik,Libertarian,397265,0.003,0,Other,0.601,122295345,George Bush,Republican,Republican
+2004,Michael Peroutka,Constitution (1999),143630,0.001,0,Other,0.601,122295345,George Bush,Republican,Republican
+2004,David Cobb,Green,119859,0.001,0,Other,0.601,122295345,George Bush,Republican,Republican
+2004,Leonard Peltier,Peace and Freedom,27607,0.0,0,Other,0.601,122295345,George Bush,Republican,Republican
+2004,Walt Brown,Socialist,10837,0.0,0,Other,0.601,122295345,George Bush,Republican,Republican
+2004,Roger Calero,Socialist Workers,3689,0.0,0,Other,0.601,122295345,George Bush,Republican,Republican
+2004,Thomas Harens,Christian Freedom,2387,0.0,0,Other,0.601,122295345,George Bush,Republican,Republican
+2008,Barack H. Obama II,Democratic,69498516,0.529,365,Democrat,0.616,131313820,Barack Obama,Democratic,Democrat
+2008,John S. McCain III,Republican,59948323,0.456,173,Republican,0.616,131313820,Barack Obama,Democratic,Democrat
+2008,Ralph Nader,Independent,739034,0.006,0,Other,0.616,131313820,Barack Obama,Democratic,Democrat
+2008,Bob Barr,Libertarian,523715,0.004,0,Other,0.616,131313820,Barack Obama,Democratic,Democrat
+2008,Chuck Baldwin,Constitution (1999),199750,0.002,0,Other,0.616,131313820,Barack Obama,Democratic,Democrat
+2008,Cynthia McKinney,Green,161797,0.001,0,Other,0.616,131313820,Barack Obama,Democratic,Democrat
+2008,Alan Keyes,America Independent,47941,0.0,0,Other,0.616,131313820,Barack Obama,Democratic,Democrat
+2012,Barack H. Obama II,Democratic,65915795,0.511,332,Democrat,0.586,129085410,Barack Obama,Democratic,Democrat
+2012,Mitt Romney,Republican,60933504,0.472,206,Republican,0.586,129085410,Barack Obama,Democratic,Democrat
+2012,Gary E. Johnson,Libertarian,1275971,0.01,0,Other,0.586,129085410,Barack Obama,Democratic,Democrat
+2012,Jill E. Stein,Green,469627,0.004,0,Other,0.586,129085410,Barack Obama,Democratic,Democrat
+2012,Virgil H. Goode Jr.,Constitution (1999),122389,0.001,0,Other,0.586,129085410,Barack Obama,Democratic,Democrat
+2012,Roseanne C. Barr,Peace and Freedom,67326,0.0,0,Other,0.586,129085410,Barack Obama,Democratic,Democrat
+2012,Ross C. Anderson,Justice,43018,0.0,0,Other,0.586,129085410,Barack Obama,Democratic,Democrat
+2012,Thomas C. Hoefling,America's,40628,0.0,0,Other,0.586,129085410,Barack Obama,Democratic,Democrat
+2016,Donald J. Trump,Republican,62984828,0.461,306,Republican,0.601,136669276,Donald Trump,Republican,Republican
+2016,Hillary R. Clinton,Democratic,65853514,0.482,232,Democrat,0.601,136669276,Donald Trump,Republican,Republican
+2016,Gary E. Johnson,Libertarian,4489341,0.033,0,Other,0.601,136669276,Donald Trump,Republican,Republican
+2016,Jill E. Stein,Green,1457218,0.011,0,Other,0.601,136669276,Donald Trump,Republican,Republican
+2016,Evan McMullin,Independent,731991,0.005,0,Other,0.601,136669276,Donald Trump,Republican,Republican
+2016,Darrell Castle,Constitution (1999),203090,0.002,0,Other,0.601,136669276,Donald Trump,Republican,Republican
+2016,Gloria La Riva,Socialism and Liberation,74401,0.0,0,Other,0.601,136669276,Donald Trump,Republican,Republican
+2020,Joseph R. Biden Jr.,Democratic,81268924,0.513,306,Democrat,0.662,158383403,Joe Biden,Democratic,Democrat
+2020,Donald J. Trump,Republican,74216154,0.469,232,Republican,0.662,158383403,Joe Biden,Democratic,Democrat
+2020,Jo Jorgensen,Libertarian,1865724,0.012,0,Other,0.662,158383403,Joe Biden,Democratic,Democrat
+2020,Howard G. Hawkins,Green,405035,0.003,0,Other,0.662,158383403,Joe Biden,Democratic,Democrat

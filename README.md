@@ -1,0 +1,60 @@
+# US 2020 Election Analysis
+
+## Project Overview
+This project explores voting behavior in the 2020 US Presidential Election using data visualization techniques in Tableau.
+
+Rather than simply presenting results, the analysis focuses on uncovering patterns in political alignment, regional differences, and demographic influence on voting outcomes.
+
+The goal was to explore voting patterns across states, focusing on:
+- Party dominance by state
+- Urban vs rural voting behavior
+- Swing state dynamics
+- Demographic influence on voting trends
+
+## Tableau Dashboard
+View the interactive dashboard here:
+https://public.tableau.com/views/US_2020-Election_Analysis/US2020PresidentialElectionDataAnalysisandInsights?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+This interactive dashboard provides a comprehensive view of the 2020 US Election, enabling exploration of voting patterns, demographic influences, and regional political trends.
+
+Key features:
+- State-level vote distribution analysis
+- Urban vs rural voting comparisons
+- Swing state margin visualization
+- Demographic correlation insights
+
+## Data Source
+
+The dataset includes county-level voting data from the 2020 US Presidential Election, combined with demographic and historical indicators such as:
+
+- Population density
+- Median income
+- Education levels
+- Historical voting trends
+
+The data was cleaned and structured to enable comparative analysis across states and regions.
+
+## Key Insights
+- Republican dominance is more pronounced in rural regions, indicating a strong geographic divide in political alignment.
+- Democratic support shows a strong positive correlation with population density, suggesting urban concentration plays a significant role in political behavior.
+- Swing states exhibit significantly tighter vote margins, highlighting their strategic importance in election outcomes.
+- Demographic factors such as income and education display measurable correlations with voting patterns across states.
+
+## Visualizations
+
+The following visualizations highlight the key analytical findings from the dataset:
+
+### Main Dashboard
+![Main Dashboard](images/Main_Dashboard.png)
+
+### Demographic Analysis
+![Demographic Analysis](images/demographic_analysis.png)
+
+### Party Win Count
+![Party Win Count](images/party_win_count.png)
+
+### Swing States
+![Swing States](images/swing_states.png)
+
+### Urban vs Rural
+![Urban vs Rural](images/urban_rural.png)
