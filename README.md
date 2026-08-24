@@ -82,3 +82,6 @@ The following visualizations highlight the key analytical findings from the data
 4. Open `Notebooks/ElectionVIZ_Project.ipynb` for the main analysis
 5. Raw and cleaned data files are located in `Data/`
 
+
+## License
+This project is licensed under the terms specified in the LICENSE file.
