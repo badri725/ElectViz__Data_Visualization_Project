@@ -66,3 +66,9 @@ The following visualizations highlight the key analytical findings from the data
 - `Images/` — exported dashboard visuals
 - `Presentation/` — slides and stakeholder summary
 - `Reports/` — written findings and analysis reports
+
+
+
+## Tools & Technologies
+- Python (Pandas, Jupyter Notebook) — data cleaning and exploratory analysis
+- Tableau Public — interactive dashboard and visualization
