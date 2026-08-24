@@ -72,3 +72,13 @@ The following visualizations highlight the key analytical findings from the data
 ## Tools & Technologies
 - Python (Pandas, Jupyter Notebook) — data cleaning and exploratory analysis
 - Tableau Public — interactive dashboard and visualization
+
+
+
+## How to Run
+1. Clone this repository
+2. Install dependencies: `pandas`, `jupyter`, `matplotlib`/`seaborn` (if used)
+3. Open `Notebooks/ElectionVIZ_Project- EDA.ipynb` in Jupyter to see the exploratory analysis
+4. Open `Notebooks/ElectionVIZ_Project.ipynb` for the main analysis
+5. Raw and cleaned data files are located in `Data/`
+
