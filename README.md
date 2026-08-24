@@ -87,5 +87,3 @@ The following visualizations highlight the key analytical findings from the data
 This project is licensed under the terms specified in the LICENSE file.
 
 
-## Contact
-For questions, reach out via GitHub issues.
