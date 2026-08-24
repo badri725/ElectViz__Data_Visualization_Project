@@ -58,3 +58,11 @@ The following visualizations highlight the key analytical findings from the data
 
 ### Urban vs Rural
 ![Urban vs Rural](Images/urban_rural.png)
+
+
+## Project Structure
+- `Data/` — cleaned primary and historical voting datasets (CSV)
+- `Notebooks/` — Jupyter notebooks for EDA and analysis
+- `Images/` — exported dashboard visuals
+- `Presentation/` — slides and stakeholder summary
+- `Reports/` — written findings and analysis reports
